@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "date": "2026-12-25",
+      "last_checked_at": "2026-12-25T12:09:30.008009+00:00",
+      "total_sources": 23,
+      "successful_sources": 23,
+      "failed_sources": 0,
+      "new_review_signals": 0,
+      "status": "complete",
+      "failed_source_names": [],
+      "notice": "ملخص تقني للرصد؛ لا يثبت اكتمال التغطية أو عدم صدور قرارات. الإشارات تحتاج مراجعة بشرية.",
+      "runs": 1
+    },
+    {
       "date": "2026-12-24",
       "last_checked_at": "2026-12-24T19:58:10.305450+00:00",
       "total_sources": 23,
@@ -555,5 +567,5 @@
       "runs": 4
     }
   ],
-  "updated_at": "2026-12-24T19:58:10.305450+00:00"
+  "updated_at": "2026-12-25T12:09:30.008009+00:00"
 }
