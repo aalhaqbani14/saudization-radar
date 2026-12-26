@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26T11:38:53.244308+00:00",
+  "checked_at": "2026-12-26T18:50:18.701903+00:00",
   "total_sources": 23,
-  "successful_sources": 20,
-  "failed_sources": 3,
+  "successful_sources": 23,
+  "failed_sources": 0,
   "signal_count": 0,
   "sources": [
     {
@@ -12,7 +12,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "الأدلة الإجرائية",
@@ -21,7 +21,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: المهن الإدارية المساندة",
@@ -30,17 +30,16 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: المهن المحاسبية",
       "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لقرار-توطين-المهن-المحاسبية",
       "kind": "decision_page",
-      "status": "error",
-      "error_type": "HTTPError",
-      "error_code": "http_error",
-      "error_message": "رفض المصدر الطلب أو أعاد خطأ HTTP (500)",
-      "last_success_at": "2026-12-25T19:48:53.250365+00:00"
+      "status": "ok",
+      "changed": false,
+      "first_baseline": false,
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: مهن إدارة المشاريع",
@@ -49,7 +48,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: مهن المشتريات",
@@ -58,7 +57,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: مهن المبيعات",
@@ -67,7 +66,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "قرار: مهنة مشرف مسكن",
@@ -76,7 +75,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: المشتريات والعقود والمستودعات",
@@ -85,17 +84,16 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: مهن إدارة المشاريع",
       "url": "https://www.hrsd.gov.sa/media-center/news/رفع-نسب-توطين-مهن-إدارة-المشاريع-0",
       "kind": "decision_page",
-      "status": "error",
-      "error_type": "HTTPError",
-      "error_code": "http_error",
-      "error_message": "رفض المصدر الطلب أو أعاد خطأ HTTP (500)",
-      "last_success_at": "2026-12-25T19:48:53.250365+00:00"
+      "status": "ok",
+      "changed": false,
+      "first_baseline": false,
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: مهن التسويق",
@@ -104,17 +102,16 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: المهن الهندسية",
       "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لقرار-توطين-المهن-الهندسية",
       "kind": "decision_page",
-      "status": "error",
-      "error_type": "HTTPError",
-      "error_code": "http_error",
-      "error_message": "رفض المصدر الطلب أو أعاد خطأ HTTP (500)",
-      "last_success_at": "2026-12-25T19:48:53.250365+00:00"
+      "status": "ok",
+      "changed": false,
+      "first_baseline": false,
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: المهن الفنية الهندسية",
@@ -123,7 +120,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: إداريات مراكز الاسترخاء والعناية الشخصية",
@@ -132,7 +129,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: الاتصالات وتقنية المعلومات",
@@ -141,7 +138,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: المهن القانونية",
@@ -150,7 +147,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: مهن الاستشارات والأعمال",
@@ -159,7 +156,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: مهن خدمة العملاء",
@@ -168,7 +165,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: الأنشطة والمهن العقارية",
@@ -177,7 +174,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: التعليم العام الأهلي والعالمي",
@@ -186,7 +183,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: مهن الطيران المرخصة",
@@ -195,7 +192,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: منافذ خدمات البريد ونقل الطرود",
@@ -204,7 +201,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     },
     {
       "name": "مرجع إضافي: توطين أنشطة ومهن في منطقة المدينة المنورة",
@@ -213,7 +210,7 @@
       "status": "ok",
       "changed": false,
       "first_baseline": false,
-      "last_success_at": "2026-12-26T11:38:53.244308+00:00"
+      "last_success_at": "2026-12-26T18:50:18.701903+00:00"
     }
   ],
   "coverage_notice": "هذه حالة تشغيل الرصد فقط ولا تثبت حداثة القرارات أو اكتمال تغطية الوزارة."

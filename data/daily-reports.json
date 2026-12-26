@@ -2,19 +2,15 @@
   "reports": [
     {
       "date": "2026-12-26",
-      "last_checked_at": "2026-12-26T11:38:53.244308+00:00",
+      "last_checked_at": "2026-12-26T18:50:18.701903+00:00",
       "total_sources": 23,
-      "successful_sources": 20,
-      "failed_sources": 3,
+      "successful_sources": 23,
+      "failed_sources": 0,
       "new_review_signals": 0,
-      "status": "partial",
-      "failed_source_names": [
-        "قرار: المهن المحاسبية",
-        "مرجع إضافي: مهن إدارة المشاريع",
-        "مرجع إضافي: المهن الهندسية"
-      ],
+      "status": "complete",
+      "failed_source_names": [],
       "notice": "ملخص تقني للرصد؛ لا يثبت اكتمال التغطية أو عدم صدور قرارات. الإشارات تحتاج مراجعة بشرية.",
-      "runs": 1
+      "runs": 2
     },
     {
       "date": "2026-12-25",
@@ -583,5 +579,5 @@
       "runs": 4
     }
   ],
-  "updated_at": "2026-12-26T11:38:53.244308+00:00"
+  "updated_at": "2026-12-26T18:50:18.701903+00:00"
 }
