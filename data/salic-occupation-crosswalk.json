@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "asOf": "2026-11-03",
   "generatedFrom": "2026-11-04 workforce Excel aggregates (75 titles) + user-supplied HRSD procedural guides + project occupation catalog",
-  "referenceDate": "2026-11-22",
+  "referenceDate": "2026-12-28",
   "organization": "SALIC",
   "privacy": "aggregated_titles_only_no_employee_names_ids_wages",
   "scope": "Every job title in dated SALIC employee sheet, not every code in national taxonomy",
   "limits": [
-    "The 37 exact guide matches are officially listed occupation reference codes, NOT Qiwa-verified employee codes.",
-    "5 catalog_partial matches are unconfirmed in a current public procedural guide; restricted project documentation is not reproduced.",
-    "30 archive_only matches rely on 2019 GASTAT taxonomy and must be confirmed against 2026 Qiwa codes.",
-    "3 titles lack exact reference code matches. No occupation codes are guessed.",
+    "44 exact guide matches are official reference codes, not verified Qiwa employee codes.",
+    "4 catalog-partial matches remain unconfirmed in a current official guide.",
+    "24 archive-only matches require confirmation in Qiwa.",
+    "3 titles have no exact reference code.",
     "HRDF employment-support targeted occupation lists mix code lengths and sector-specific incentives; they are not treated as proof of Qiwa code or SALIC regulatory obligations.",
     "Official decisions may require entity activity, duties performed, wages, social-insurance records and certifications; all remain unverified."
   ],
@@ -20,17 +20,17 @@
     "saudi": 117,
     "nonSaudi": 54,
     "byStatus": {
+      "archive_only": {
+        "titles": 24,
+        "employees": 53
+      },
       "guide_exact": {
-        "titles": 37,
-        "employees": 74
+        "titles": 44,
+        "employees": 104
       },
       "catalog_partial": {
-        "titles": 5,
-        "employees": 11
-      },
-      "archive_only": {
-        "titles": 30,
-        "employees": 82
+        "titles": 4,
+        "employees": 10
       },
       "unmapped": {
         "titles": 3,
@@ -68,15 +68,18 @@
       "total": 10,
       "saudi": 7,
       "nonSaudi": 3,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "121110",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -84,22 +87,25 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 121110 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "أخصائي استثمار",
       "total": 10,
       "saudi": 5,
       "nonSaudi": 5,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241202",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -107,7 +113,7 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 241202 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "مساعد إداري",
@@ -139,15 +145,18 @@
       "total": 5,
       "saudi": 0,
       "nonSaudi": 5,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241303",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -155,7 +164,7 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 241303 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "محاسب",
@@ -661,36 +670,43 @@
       "total": 1,
       "saudi": 0,
       "nonSaudi": 1,
-      "status": "catalog_partial",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241201",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
           "catalogTier": "decision_guide",
-          "sourceUrls": []
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+          ]
         }
       ],
       "referenceCode": "241201",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "ورد في فهرس الرادار، لكن دليل القرار الساري ورمز قوى لهذا الموظف لم يُثبتا بعد."
+      "guidance": "رمز مرجعي 241201 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة. يلزم مراجعة تداخل قرار الاستشارات."
     },
     {
       "title": "أخصائي تخطيط مالي",
       "total": 2,
       "saudi": 0,
       "nonSaudi": 2,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241203",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -698,7 +714,7 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 241203 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "أخصائي علاقات عامة",
@@ -1198,15 +1214,18 @@
       "total": 1,
       "saudi": 1,
       "nonSaudi": 0,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241308",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -1214,7 +1233,7 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 241308 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "أخصائي دعم فني",
@@ -1292,15 +1311,18 @@
       "total": 1,
       "saudi": 1,
       "nonSaudi": 0,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
           "code": "241311",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
           ]
         }
       ],
@@ -1308,7 +1330,7 @@
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "رمز مرجعي 241311 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
       "title": "أخصائي قانوني",

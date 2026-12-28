@@ -13,7 +13,7 @@ function labelStats(d,roles){
  const v=stats(roles),active=v.total>=d.min;
  let calc=active?"المطلوب حسابيًا: "+required(v.total,d.percent,d.rounding):"دون حد التطبيق العددي الظاهر";
  let gap=active?Math.max(0,required(v.total,d.percent,d.rounding)-v.saudi):null;
- return '<div class="row"><span class="fact">المطابقون بالاسم <b>'+v.total+'</b></span><span class="fact">سعوديون <b>'+v.saudi+'</b></span><span class="fact">غير سعوديين <b>'+(v.total-v.saudi)+'</b></span><span class="fact">'+esc(calc)+'</span><span class="fact">'+(gap===null?"فجوة: غير قابلة للاحتساب بسبب الحد العددي":"الفجوة الحسابية المشروطة: <b>"+gap+"</b>")+'</span></div>'
+ return '<div class="row"><span class="fact">المطابقون بالاسم <b>'+v.total+'</b></span><span class="fact">سعوديون <b>'+v.saudi+'</b></span><span class="fact">غير سعوديين <b>'+(v.total-v.saudi)+'</b></span><span class="fact">'+esc(calc)+'</span><span class="fact">'+(gap===null?"فجوة: غير قابلة للاحتساب بسبب الحد العددي":""+(d.id==="finance"?"الفجوة التخطيطية: ":"الفجوة الحسابية المشروطة: ")+"<b>"+gap+"</b>")+'</span></div>'
 }
 function wageLabel(d){
  const w=d.minimumEligibleSaudiWage;

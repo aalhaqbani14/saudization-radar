@@ -3,7 +3,7 @@
   "status": "historical_augmented",
   "headlineTotal": 2047,
   "coverageNote": "مرجع بحث موسّع: التصنيف السعودي الموحد للمهن (هيئة الإحصاء، نسخة 2019) مضافًا إلى رموز أدلة القرارات وصفحات وزارة الموارد البشرية المتحققة. ليس نسخة كاملة من تصنيف الوزارة الحالي لعام 2026، ولا يثبت انطباق التوطين أو رمز الموظف في قوى.",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-28",
   "groups": [
     {
       "id": "0",
@@ -571,9 +571,14 @@
       "code": "121110",
       "title": "مدير استثمار",
       "group": "1",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Investment Manager"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Investment Manager",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "121111",
@@ -587,9 +592,14 @@
       "code": "121112",
       "title": "مدير ائتمان",
       "group": "1",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Credit Manager"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Credit Manager",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "121113",
@@ -611,9 +621,14 @@
       "code": "121115",
       "title": "مدير وساطة مالية",
       "group": "1",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial brokerage Manager"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial brokerage Manager",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "121116",
@@ -859,9 +874,14 @@
       "code": "121308",
       "title": "مدير رقابة خدمات مالية",
       "group": "1",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Services Control Manager"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Services Control Manager",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "121309",
@@ -5689,26 +5709,55 @@
       "title": "أخصائي استشارات مالية",
       "group": "2",
       "decisionIds": [
-        "consulting"
+        "consulting",
+        "finance"
       ],
       "sourceTier": "decision_guide",
-      "titleEn": "Financial Consulting Specialist"
+      "titleEn": "Financial Consulting Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241202",
       "title": "أخصائي استثمار",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Investment Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Investment Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241203",
       "title": "أخصائي تخطيط مالي",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Planning Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Planning Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
+    },
+    {
+      "code": "241204",
+      "title": "مستشار استثمار",
+      "group": "2",
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      },
+      "aliases": [
+        "خبير استثمار"
+      ]
     },
     {
       "code": "241301",
@@ -5730,25 +5779,40 @@
       "code": "241303",
       "title": "أخصائي تحليل مالي",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Analysis Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Analysis Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241304",
       "title": "محقق مالي",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Investigator"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Investigator",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241305",
       "title": "أخصائي تطوير منتجات مالية",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Product Development Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Product Development Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241306",
@@ -5770,9 +5834,14 @@
       "code": "241308",
       "title": "أخصائي خزانة",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Treasury Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Treasury Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241309",
@@ -5794,17 +5863,51 @@
       "code": "241311",
       "title": "أخصائي رقابة مالية",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Financial Control Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Financial Control Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "241312",
       "title": "أخصائي إيرادات حكومية",
       "group": "2",
-      "decisionIds": [],
-      "sourceTier": "official_gastat_2019",
-      "titleEn": "Government Revenue Specialist"
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "titleEn": "Government Revenue Specialist",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
+    },
+    {
+      "code": "241313",
+      "title": "مستشار مالي",
+      "group": "2",
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
+    },
+    {
+      "code": "241314",
+      "title": "خبير مالي",
+      "group": "2",
+      "decisionIds": [
+        "finance"
+      ],
+      "sourceTier": "decision_guide",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      }
     },
     {
       "code": "242101",

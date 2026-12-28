@@ -6,6 +6,7 @@ const groups={
  procurement:["أخصائي مشتريات","مدير مشتريات","أخصائي أبحاث أسواق"],
  project:["مدير إدارة مشاريع","أخصائي إدارة مشاريع"],
  marketing:["أخصائي تسويق","مصمم جرافيك","أخصائي علاقات عامة","مدير دعاية وإعلان"],
+ finance:["أخصائي تحليل مالي","أخصائي استشارات مالية","مدير استثمار","أخصائي رقابة مالية","أخصائي استثمار","أخصائي تخطيط مالي","أخصائي تطوير منتجات مالية","أخصائي خزانة","مدير ائتمان","مدير رقابة خدمات مالية","محقق مالي","أخصائي إيرادات حكومية","مدير وساطة مالية","مستشار استثمار","خبير استثمار","مستشار مالي","خبير مالي"],
  accounting:["محاسب","مدير مالي","مدير خزينة","مدير ميزانية","مدير مراجعة داخلية","مراجع داخلي","أخصائي حسابات ضرائب"],
  consulting:["أخصائي استشارات أعمال","أخصائي استشارات مالية"],
  legal:["أخصائي قانوني"],
@@ -15,7 +16,7 @@ const groups={
 // Organizational category only: these roles are displayed with administrative support,
 // but are excluded from decision 132249 calculations unless official codes later prove otherwise.
 const relatedNonTarget={admin:["أخصائي إداري"]};
-const names={admin:"المهن الإدارية المساندة",procurement:"المشتريات",project:"إدارة المشاريع",marketing:"التسويق",accounting:"المحاسبة",consulting:"الاستشارات",legal:"المهن القانونية",ict:"تقنية المعلومات",sales:"المبيعات"};
+const names={admin:"المهن الإدارية المساندة",procurement:"المشتريات",project:"إدارة المشاريع",marketing:"التسويق",accounting:"المحاسبة",finance:"المهن المالية",consulting:"الاستشارات",legal:"المهن القانونية",ict:"تقنية المعلومات",sales:"المبيعات"};
 // Rates are indicative as of 2026-11-03, NOT a determination of legal scope.
 // 'conditional' groups cannot safely use a combined workforce count to calculate a mandatory gap.
 const policies={
@@ -23,6 +24,7 @@ const policies={
  procurement:{rate:70,min:3,kind:"general",rounding:"nearest",detail:"عدد العاملين في قائمة المهن الرسمية قد يختلف عن المسميات المطابقة في الملف."},
  project:{rate:70,min:3,kind:"future",effective:"2027-02-14",detail:"نسبة 70% تبدأ في 14 فبراير 2027 للمنشآت التي تضم 3 عاملين فأكثر في المهن الثلاث المستهدفة؛ هي فجوة تخطيطية مستقبلية وليست حكم امتثال حالي."},
  marketing:{rate:60,min:3,kind:"general",rounding:"nearest",detail:"يشترط أجر 5,500 ريال لاحتساب السعودي في مهن التسويق، مع مطابقة الرموز المهنية الرسمية؛ لا تتضمن بيانات الموظفين الحالية الأجور."},
+ finance:{rate:50,min:2,kind:"future",effective:"2027-05-23",rounding:"nearest",detail:"قرار 107404: 50% من المهن المحددة على مستوى الكيان من 23 مايو 2027 عند وجود عاملين فأكثر؛ تستثنى الأنشطة الخاضعة لإشراف هيئة السوق المالية أو البنك المركزي السعودي. تحقق من النشاط والرموز والمهام؛ الفجوة تخطيطية."},
  accounting:{rate:50,min:5,kind:"general",rounding:"nearest",detail:"50% اعتبارًا من 27 أكتوبر 2026 عند وجود 5 محاسبين فأكثر، مع اشتراط الاعتماد المهني والأجر (6,000 ريال للبكالوريوس أو 4,500 للدبلوم). فئة 3–4 محاسبين تبدأ في 2029؛ هذه الشروط غير مثبتة في بيانات الموظفين الحالية."},
  ict:{rate:null,min:5,kind:"grouped",detail:"نسبة 25% تُحتسب لكل مجموعة تخصصية بشكل مستقل، ولا يمكن جمع جميع موظفي التقنية في مقام واحد."},
  legal:{rate:70,min:1,kind:"general",rounding:"nearest",detail:"وفق الدليل المرفق، القرار يشمل جميع منشآت القطاع الخاص للمهن القانونية الأربع، ويشترط أجرًا خاضعًا للاشتراك لا يقل عن 5,500 ريال لاحتساب السعودي. الحكم النهائي يحتاج مطابقة رمز المهنة والأجر."},
@@ -86,7 +88,7 @@ function header(id){
  const g=group(id),r=official(id);
  const cards=r?
   [{label:"الموظفون",value:r.total},{label:"السعوديون",value:r.saudi},{label:"غير السعوديين",value:r.nonSaudi},{label:"الاحتياج",value:r.numericGap}]:
-  [{label:"الموظفون",value:g.total},{label:"السعوديون",value:g.saudi},{label:"غير السعوديين",value:g.other},{label:"الفجوة التقديرية",value:g.gap===null?"—":g.gap}];
+  [{label:"الموظفون",value:g.total},{label:"السعوديون",value:g.saudi},{label:"غير السعوديين",value:g.other},{label:g.status==="future"?"الفجوة التخطيطية":"الفجوة التقديرية",value:g.gap===null?"—":g.gap}];
  const heading=r?"مؤشرات التوطين · "+r.asOf.split("-").reverse().join("/"):"مؤشرات القوى العاملة · 03/11/2026";
  const brief=r?"نسبة التوطين "+r.reportedSaudiPercent+"% · المستهدف "+r.targetPercent+"% · المصدر: وزارة الموارد البشرية والتنمية الاجتماعية":
  "المؤشرات مبنية على المسميات المهنية في بيانات سالك، وتخضع لمراجعة نطاق كل قرار.";
@@ -97,7 +99,7 @@ function compact(id){
  const g=group(id),r=official(id);
  if(r)return '<div class="wf-compact"><strong>مؤشرات وزارة الموارد البشرية · '+clean(r.asOf)+'</strong><span>'+r.total+' موظفًا · '+r.saudi+' سعودي · '+r.nonSaudi+' غير سعودي</span><span>التوطين '+r.reportedSaudiPercent+'% · الاحتياج <b>'+r.numericGap+'</b></span></div>';
  if(!g.total)return '<div class="wf-compact">لا تتوفر بيانات وظيفية مدرجة لهذا القرار.</div>';
- return '<div class="wf-compact"><strong>مؤشرات القوى العاملة</strong><span>'+g.total+' موظفًا · '+g.saudi+' سعودي · '+g.other+' غير سعودي</span><span>الفجوة التقديرية: <b>'+(g.gap===null?"قيد التحقق":g.gap)+'</b></span></div>';
+ return '<div class="wf-compact"><strong>مؤشرات القوى العاملة</strong><span>'+g.total+' موظفًا · '+g.saudi+' سعودي · '+g.other+' غير سعودي</span><span>'+(g.status==="future"?"الفجوة التخطيطية":"الفجوة التقديرية")+' : <b>'+(g.gap===null?"قيد التحقق":g.gap)+'</b></span></div>';
 }
 function render(id){
  const g=group(id),p=g.policy,record=official(id);

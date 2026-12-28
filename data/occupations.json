@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-28",
   "methodology": "نسخة أعمال مختارة تضم الرموز المرتبطة بالمهن الإدارية والتشغيلية والتجارية والقانونية والهندسية وغيرها، باستثناء قرارات الصحة والرياضة والسياحة. الرموز غير الموجودة بالفهرس قد تخضع لقرارات أخرى. تبقى مصادر الجداول الرسمية واجبة التحقق.",
   "occupations": [
     {
@@ -946,14 +946,21 @@
       "code": "241201",
       "title": "أخصائي استشارات مالية",
       "decisionIds": [
-        "consulting"
+        "consulting",
+        "finance"
       ],
       "verified": "دليل المهن الاستشارية · جدول المهن",
       "primaryEffective": null,
       "source": "https://www.hrsd.gov.sa/sites/default/files/2023-03/11102022.pdf",
       "sourceTable": "دليل المهن الاستشارية · جدول المهن",
-      "notes": "الرمز موثق في دليل مهني أو قطاعي؛ انطباق القرار يعتمد على نطاقه وتحديثاته.",
-      "evidenceQuality": "historical"
+      "notes": "الرمز موثق في دليل مهني أو قطاعي؛ انطباق القرار يعتمد على نطاقه وتحديثاته. مرتبط أيضًا بقرار المهن المالية 107404 من 23 مايو 2027؛ تحقق من انطباق كل قرار.",
+      "evidenceQuality": "historical",
+      "decisionSources": {
+        "finance": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+      },
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
     },
     {
       "code": "242106",
@@ -1034,6 +1041,262 @@
       "sourceTable": "الجدول 5",
       "notes": "قد يخضع لأكثر من قرار، حسب النشاط والكيان والمهنة.",
       "evidenceQuality": "historical"
+    },
+    {
+      "code": "241303",
+      "title": "أخصائي تحليل مالي",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "121110",
+      "title": "مدير استثمار",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241311",
+      "title": "أخصائي رقابة مالية",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241202",
+      "title": "أخصائي استثمار",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241203",
+      "title": "أخصائي تخطيط مالي",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241305",
+      "title": "أخصائي تطوير منتجات مالية",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241308",
+      "title": "أخصائي خزانة",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "121112",
+      "title": "مدير ائتمان",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "121308",
+      "title": "مدير رقابة خدمات مالية",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241304",
+      "title": "محقق مالي",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241312",
+      "title": "أخصائي إيرادات حكومية",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "121115",
+      "title": "مدير وساطة مالية",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241204",
+      "title": "مستشار استثمار",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. يشترك مسميا مستشار استثمار وخبير استثمار بالرمز نفسه؛ لا تُكرر العامل. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241204",
+      "title": "خبير استثمار",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. يشترك مسميا مستشار استثمار وخبير استثمار بالرمز نفسه؛ لا تُكرر العامل. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241313",
+      "title": "مستشار مالي",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
+    },
+    {
+      "code": "241314",
+      "title": "خبير مالي",
+      "decisionIds": [
+        "finance"
+      ],
+      "verified": "مرجع قرار 107404 · جدول المهن المالية",
+      "primaryEffective": "2027-05-23",
+      "source": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "sourceTable": "جدول (1) · ص4 · 17 مسمى",
+      "notes": "رمز مرجعي لا يثبت رمز الموظف في قوى. التطبيق من 23 مايو 2027؛ تحقق من النشاط والاستثناءات.",
+      "evidenceQuality": "current",
+      "decisionEffective": {
+        "finance": "2027-05-23"
+      }
     }
   ]
 }

@@ -60,7 +60,7 @@ function csv(){
  const selected=core.filter(db,{status:$("status-filter").value,query:$("query").value});
  const data=core.exportCsv(db,selected);
  const url=URL.createObjectURL(new Blob([data],{type:"text/csv;charset=utf-8"}));
- const a=document.createElement("a");a.href=url;a.download="SALIC-occupation-reference-crosswalk-2026-11-22.csv";
+ const a=document.createElement("a");a.href=url;a.download="SALIC-occupation-reference-crosswalk-"+db.referenceDate+".csv";
  document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);
 }
 async function init(){

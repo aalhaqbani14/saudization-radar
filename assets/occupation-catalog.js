@@ -42,20 +42,20 @@
     const term = normalize(q.value);
     const selected = group.value;
     const found = items.filter(r => (!selected || r.group === selected) &&
-      (!term || normalize(r.code).includes(term) || normalize(r.title).includes(term) || normalize(r.titleEn).includes(term)));
+      (!term || normalize(r.code).includes(term) || normalize(r.title).includes(term) || (r.aliases||[]).some(t=>normalize(t).includes(term)) || normalize(r.titleEn).includes(term)));
     const fragment = document.createDocumentFragment();
     found.slice(0,60).forEach(item => {
       const g = groups.get(item.group);
       const row = create('div', null, 'result');
       const details = create('div');
-      details.append(create('strong', item.title), create('small', g ? g.name : 'مجموعة غير محددة'));
+      details.append(create('strong', item.title), create('small', g ? g.name : 'مجموعة غير محددة')); if(item.aliases?.length) details.append(create('small', 'مسميات أخرى بالرمز نفسه: '+item.aliases.join('، ')));
       if (item.sourceTier === 'official_gastat_2019') {
         details.append(create('div', 'تصنيف هيئة الإحصاء 2019 — مرجع تاريخي، يلزم التحقق من أحدث رمز', 'tags'));
       } else if (item.sourceTier === 'official_group_first_page') {
         details.append(create('div', 'مستخرج من صفحة وزارة الموارد البشرية', 'tags'));
       }
       if (item.decisionIds && item.decisionIds.length) {
-        details.append(create('div','مرجع قرار توطين مرتبط — الانطباق يحتاج تحققًا','tags'));
+        details.append(create('div',item.decisionIds.includes('finance')?'المهن المالية · 50% اعتبارًا من 23 مايو 2027 — الانطباق يحتاج تحققًا':'مرجع قرار توطين مرتبط — الانطباق يحتاج تحققًا','tags'));
       }
       if (item.titleEn && normalize(item.titleEn) !== normalize(item.title)) {
         details.append(create('small', item.titleEn));

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-11-12",
+  "asOf": "2026-12-28",
   "method": "مطابقة أسماء مهن مجمعة مع رموز الدليل المرجعي؛ المصدر الرسمي متاح للمراجعة؛ رمز الموظف الفعلي في قوى والأجر والاعتماد لم تُتحقق.",
   "privacy": "مسميات وأعداد مجمعة فقط دون أسماء وهويات؛ أكواد المهن المعروضة مرجعية وليست بيانات الموظفين الفعلية من قوى.",
   "roundingNotice": "في الأدلة المراجعة يتم تقريب أجزاء الرقم للعدد الصحيح الأقرب عند نص الدليل على ذلك. الحساب تقريبي ولا يمثل تقرير التزام نظامي.",
@@ -399,6 +399,63 @@
       "codeEvidence": "مرجع الدليل الرسمي للمهنة؛ الربط مع الرمز المسجل للموظف في قوى غير متوفر",
       "qiwaVerification": "غير متوفر: لم تُستلم أكواد قوى الفعلية لكل موظف أو مستندات الأجر والاعتماد المهني",
       "matchBasis": "رموز الدليل الإجرائي ومسميات الموظفين المجمعة فقط، دون مطابقة رمز قوى الفردي"
+    },
+    {
+      "id": "finance",
+      "title": "المهن المالية",
+      "percent": 50,
+      "min": 2,
+      "rounding": "nearest",
+      "effective": "2027-05-23",
+      "rule": "القطاع الخاص على مستوى الكيان عند وجود عاملين فأكثر في المهن المحددة، باستثناء الأنشطة الخاضعة لإشراف هيئة السوق المالية أو البنك المركزي السعودي. 50% من عدد العاملين في المهن المالية المشمولة على مستوى الكيان من 23 مايو 2027، بالتقريب لأقرب عدد صحيح. عند انطباق قرارات متداخلة تطبق النسبة الأعلى.",
+      "sourcePage": "4–6",
+      "sourceUrl": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص",
+      "matchedRoles": [
+        {
+          "title": "مدير استثمار",
+          "code": "121110",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي استثمار",
+          "code": "241202",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي تحليل مالي",
+          "code": "241303",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي استشارات مالية",
+          "code": "241201",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي تخطيط مالي",
+          "code": "241203",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي خزانة",
+          "code": "241308",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        },
+        {
+          "title": "أخصائي رقابة مالية",
+          "code": "241311",
+          "referenceCodeSource": "official_procedural_guide",
+          "employeeQiwaCodeVerified": false
+        }
+      ],
+      "qiwaVerification": false,
+      "matchBasis": "exact_title_only"
     }
   ]
 }
