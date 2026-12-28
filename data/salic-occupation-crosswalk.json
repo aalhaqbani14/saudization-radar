@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-03",
-  "generatedFrom": "2026-11-04 workforce Excel aggregates (75 titles) + user-supplied HRSD procedural guides + project occupation catalog",
+  "asOf": "2026-12-28",
+  "generatedFrom": "2026-12-28 uploaded employee workbook; rows marked 'بدون عقد' excluded, normalized-name duplicate check passed, aggregate-only publication",
   "referenceDate": "2026-12-28",
   "organization": "SALIC",
   "privacy": "aggregated_titles_only_no_employee_names_ids_wages",
-  "scope": "Every job title in dated SALIC employee sheet, not every code in national taxonomy",
+  "scope": "74 profession titles from the supplied roster after excluding entries marked بدون عقد and deduplicating normalized names; no names or IDs",
   "limits": [
-    "44 exact guide matches are official reference codes, not verified Qiwa employee codes.",
-    "4 catalog-partial matches remain unconfirmed in a current official guide.",
-    "24 archive-only matches require confirmation in Qiwa.",
+    "Official reference codes identify the target occupation, not the employee's Qiwa-verified code.",
+    "Catalog-only matches are historical reference codes and require confirmation against current Qiwa records.",
+    "Unmapped titles require checking the current Qiwa code.",
     "3 titles have no exact reference code.",
     "HRDF employment-support targeted occupation lists mix code lengths and sector-specific incentives; they are not treated as proof of Qiwa code or SALIC regulatory obligations.",
     "Official decisions may require entity activity, duties performed, wages, social-insurance records and certifications; all remain unverified."
   ],
   "summary": {
-    "titles": 75,
-    "totalEmployees": 171,
-    "saudi": 117,
-    "nonSaudi": 54,
+    "titles": 74,
+    "totalEmployees": 166,
+    "saudi": 113,
+    "nonSaudi": 53,
     "byStatus": {
-      "archive_only": {
-        "titles": 24,
-        "employees": 53
-      },
       "guide_exact": {
-        "titles": 44,
-        "employees": 104
+        "titles": 42,
+        "employees": 98
       },
       "catalog_partial": {
         "titles": 4,
         "employees": 10
+      },
+      "archive_only": {
+        "titles": 25,
+        "employees": 54
       },
       "unmapped": {
         "titles": 3,
@@ -64,32 +64,6 @@
       "guidance": "مسمى تنظيمي إداري عام؛ لا يدخل تلقائيًا ضمن قرار المهن الإدارية المساندة 132249، ويلزم رمز قوى والمهام الفعلية."
     },
     {
-      "title": "مدير استثمار",
-      "total": 10,
-      "saudi": 7,
-      "nonSaudi": 3,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "121110",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "finance"
-          ],
-          "catalogTier": "decision_guide",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
-            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
-          ]
-        }
-      ],
-      "referenceCode": "121110",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "رمز مرجعي 121110 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
-    },
-    {
       "title": "أخصائي استثمار",
       "total": 10,
       "saudi": 5,
@@ -116,10 +90,36 @@
       "guidance": "رمز مرجعي 241202 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
     },
     {
+      "title": "مدير استثمار",
+      "total": 9,
+      "saudi": 6,
+      "nonSaudi": 3,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "121110",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf",
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+          ]
+        }
+      ],
+      "referenceCode": "121110",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "رمز مرجعي 121110 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
+    },
+    {
       "title": "مساعد إداري",
       "total": 7,
-      "saudi": 4,
-      "nonSaudi": 3,
+      "saudi": 7,
+      "nonSaudi": 0,
       "status": "guide_exact",
       "candidateCodes": [
         {
@@ -139,6 +139,54 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "الدليل الرسمي يسرد 412001 لمهنة مساعد إداري؛ عدد 7 (4 سعوديين، 3 غير سعوديين) بالمسمى فقط، وليس إثباتًا أن العمال الثلاثة يحملون هذا الرمز في قوى."
+    },
+    {
+      "title": "محلل نظم المعلومات",
+      "total": 6,
+      "saudi": 5,
+      "nonSaudi": 1,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "251102",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "ict"
+          ],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "251102",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "مدير إداري",
+      "total": 6,
+      "saudi": 6,
+      "nonSaudi": 0,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "121902",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "121902",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
       "title": "أخصائي تحليل مالي",
@@ -192,79 +240,6 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
-      "title": "محلل نظم المعلومات",
-      "total": 6,
-      "saudi": 5,
-      "nonSaudi": 1,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "251102",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "ict"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "251102",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "مدير إداري",
-      "total": 6,
-      "saudi": 6,
-      "nonSaudi": 0,
-      "status": "archive_only",
-      "candidateCodes": [
-        {
-          "code": "121902",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "121902",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
-    },
-    {
-      "title": "أخصائي مشتريات",
-      "total": 5,
-      "saudi": 5,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "243102",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "procurement"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-almshtryat.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "243102",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
       "title": "مدير إدارة مشاريع",
       "total": 5,
       "saudi": 4,
@@ -311,79 +286,6 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
-      "title": "مدير مالي",
-      "total": 3,
-      "saudi": 3,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "121101",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "accounting"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajryy-lqrar-twtyn-mhn-almhasbyt.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "121101",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "أخصائي أداء مؤسسي",
-      "total": 2,
-      "saudi": 0,
-      "nonSaudi": 2,
-      "status": "archive_only",
-      "candidateCodes": [
-        {
-          "code": "242119",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "242119",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
-    },
-    {
-      "title": "أخصائي تسويق",
-      "total": 2,
-      "saudi": 1,
-      "nonSaudi": 1,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "243110",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "marketing"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-ala-jray-y-lqrar-twtyn-mhn-altswyq-v5.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "243110",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
       "title": "أخصائي عمليات موارد بشرية",
       "total": 3,
       "saudi": 3,
@@ -409,73 +311,29 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
-      "title": "رئيس تنفيذي",
+      "title": "أخصائي مشتريات",
       "total": 3,
       "saudi": 3,
       "nonSaudi": 0,
-      "status": "archive_only",
+      "status": "guide_exact",
       "candidateCodes": [
         {
-          "code": "112001",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
+          "code": "243102",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "procurement"
+          ],
           "catalogTier": "official_gastat_2019",
           "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-almshtryat.pdf"
           ]
         }
       ],
-      "referenceCode": "112001",
+      "referenceCode": "243102",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
-    },
-    {
-      "title": "عامل تنظيف أدوات مطبخ",
-      "total": 2,
-      "saudi": 0,
-      "nonSaudi": 2,
-      "status": "archive_only",
-      "candidateCodes": [
-        {
-          "code": "941201",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "941201",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
-    },
-    {
-      "title": "عامل تنظيف مكاتب ومنشآت",
-      "total": 1,
-      "saudi": 0,
-      "nonSaudi": 1,
-      "status": "archive_only",
-      "candidateCodes": [
-        {
-          "code": "911203",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "911203",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
       "title": "محلل بيانات",
@@ -526,79 +384,52 @@
       "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
-      "title": "مدير عمليات موارد بشرية",
+      "title": "مدير مالي",
       "total": 3,
       "saudi": 3,
       "nonSaudi": 0,
       "status": "guide_exact",
       "candidateCodes": [
         {
-          "code": "121201",
+          "code": "121101",
           "matchesGuide": true,
           "guideDecisionIds": [
-            "admin"
-          ],
-          "catalogTier": "decision_guide",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-alajrayy-lqrar-twtyn-almhn-aladaryt-almsandt--2-.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "121201",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "مدير مشتريات",
-      "total": 2,
-      "saudi": 2,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "132417",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "procurement"
-          ],
-          "catalogTier": "decision_guide",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-almshtryat.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "132417",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "مهندس حاسب آلي",
-      "total": 1,
-      "saudi": 0,
-      "nonSaudi": 1,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "215204",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "ict"
+            "accounting"
           ],
           "catalogTier": "official_gastat_2019",
           "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajryy-lqrar-twtyn-mhn-almhasbyt.pdf"
           ]
         }
       ],
-      "referenceCode": "215204",
+      "referenceCode": "121101",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "أخصائي أداء مؤسسي",
+      "total": 2,
+      "saudi": 0,
+      "nonSaudi": 2,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "242119",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "242119",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
       "title": "أخصائي إدارة مخاطر",
@@ -666,31 +497,6 @@
       "guidance": "ورد في فهرس الرادار، لكن دليل القرار الساري ورمز قوى لهذا الموظف لم يُثبتا بعد."
     },
     {
-      "title": "أخصائي استشارات مالية",
-      "total": 1,
-      "saudi": 0,
-      "nonSaudi": 1,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "241201",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "finance"
-          ],
-          "catalogTier": "decision_guide",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
-          ]
-        }
-      ],
-      "referenceCode": "241201",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "رمز مرجعي 241201 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة. يلزم مراجعة تداخل قرار الاستشارات."
-    },
-    {
       "title": "أخصائي تخطيط مالي",
       "total": 2,
       "saudi": 0,
@@ -715,6 +521,54 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "رمز مرجعي 241203 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة."
+    },
+    {
+      "title": "أخصائي تسويق",
+      "total": 2,
+      "saudi": 1,
+      "nonSaudi": 1,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "243110",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "marketing"
+          ],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-ala-jray-y-lqrar-twtyn-mhn-altswyq-v5.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "243110",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "أخصائي رقابة عمليات",
+      "total": 2,
+      "saudi": 0,
+      "nonSaudi": 2,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "242201",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "242201",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
       "title": "أخصائي علاقات عامة",
@@ -755,6 +609,29 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "المسمى الوظيفي الداخلي لا يكفي لاختيار رمز مهني؛ يلزم الاسم المسجل بقوى ووصف المهام. لا يُستعاض تلقائيًا برمز الرئيس التنفيذي."
+    },
+    {
+      "title": "رئيس تنفيذي",
+      "total": 2,
+      "saudi": 2,
+      "nonSaudi": 0,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "112001",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "112001",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
       "title": "سائق سيارة",
@@ -805,6 +682,29 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
+      "title": "عامل تنظيف أدوات مطبخ",
+      "total": 2,
+      "saudi": 0,
+      "nonSaudi": 2,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "941201",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "941201",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+    },
+    {
       "title": "كاتب موارد بشرية",
       "total": 2,
       "saudi": 2,
@@ -830,31 +730,6 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
-      "title": "مدير تنظيم إداري",
-      "total": 1,
-      "saudi": 1,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "121214",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "admin"
-          ],
-          "catalogTier": "decision_guide",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-alajrayy-lqrar-twtyn-almhn-aladaryt-almsandt--2-.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "121214",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
       "title": "مدير خزينة",
       "total": 2,
       "saudi": 2,
@@ -874,6 +749,56 @@
         }
       ],
       "referenceCode": "121104",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "مدير عمليات موارد بشرية",
+      "total": 2,
+      "saudi": 2,
+      "nonSaudi": 0,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "121201",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "admin"
+          ],
+          "catalogTier": "decision_guide",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-alajrayy-lqrar-twtyn-almhn-aladaryt-almsandt--2-.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "121201",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "مدير مشتريات",
+      "total": 2,
+      "saudi": 2,
+      "nonSaudi": 0,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "132417",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "procurement"
+          ],
+          "catalogTier": "decision_guide",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-almshtryat.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "132417",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
@@ -924,31 +849,6 @@
         }
       ],
       "referenceCode": "251205",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "وسيط سلع مستقبلية",
-      "total": 1,
-      "saudi": 0,
-      "nonSaudi": 1,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "332401",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "sales"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-ala-jray-y-lqrar-twtyn-mhn-almby-at.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "332401",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
@@ -1051,6 +951,31 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
+      "title": "أخصائي استشارات مالية",
+      "total": 1,
+      "saudi": 0,
+      "nonSaudi": 1,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "241201",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "finance"
+          ],
+          "catalogTier": "decision_guide",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/الدليل-الإجرائي-لتوطين-المهن-المالية-في-القطاع-الخاص"
+          ]
+        }
+      ],
+      "referenceCode": "241201",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "رمز مرجعي 241201 مرتبط بقرار المهن المالية 107404 بنسبة 50% من 23 مايو 2027. مطابقة المسمى فقط؛ رمز قوى ونطاق الكيان والاستثناءات غير مؤكدة. يلزم مراجعة تداخل قرار الاستشارات."
+    },
+    {
       "title": "أخصائي تخطيط قوى عاملة",
       "total": 1,
       "saudi": 1,
@@ -1133,6 +1058,29 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+    },
+    {
+      "title": "أخصائي تنظيم إداري",
+      "total": 1,
+      "saudi": 0,
+      "nonSaudi": 1,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "242103",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "242103",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة مع تصنيف هيئة الإحصاء لعام 2019 فقط؛ يتطلب التحقق من رمز قوى الفعلي والمهام."
     },
     {
       "title": "أخصائي تواصل داخلي",
@@ -1284,29 +1232,6 @@
       "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     },
     {
-      "title": "أخصائي رقابة عمليات",
-      "total": 1,
-      "saudi": 0,
-      "nonSaudi": 1,
-      "status": "archive_only",
-      "candidateCodes": [
-        {
-          "code": "242201",
-          "matchesGuide": false,
-          "guideDecisionIds": [],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "242201",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
-    },
-    {
       "title": "أخصائي رقابة مالية",
       "total": 1,
       "saudi": 1,
@@ -1358,6 +1283,29 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
+      "title": "عامل تنظيف مكاتب ومنشآت",
+      "total": 1,
+      "saudi": 0,
+      "nonSaudi": 1,
+      "status": "archive_only",
+      "candidateCodes": [
+        {
+          "code": "911203",
+          "matchesGuide": false,
+          "guideDecisionIds": [],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://quality.kku.edu.sa/sites/quality.kku.edu.sa/files/2024-03/%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D9%85%D9%87%D9%86%201.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "911203",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+    },
+    {
       "title": "عامل مطبخ",
       "total": 1,
       "saudi": 0,
@@ -1400,56 +1348,6 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "ورد في فهرس الرادار، لكن دليل القرار الساري ورمز قوى لهذا الموظف لم يُثبتا بعد."
-    },
-    {
-      "title": "فني دعم تقنية معلومات",
-      "total": 1,
-      "saudi": 1,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "351201",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "ict"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "351201",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
-    },
-    {
-      "title": "محلل قاعدة بيانات",
-      "total": 1,
-      "saudi": 1,
-      "nonSaudi": 0,
-      "status": "guide_exact",
-      "candidateCodes": [
-        {
-          "code": "252103",
-          "matchesGuide": true,
-          "guideDecisionIds": [
-            "ict"
-          ],
-          "catalogTier": "official_gastat_2019",
-          "sourceUrls": [
-            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
-          ]
-        }
-      ],
-      "referenceCode": "252103",
-      "recordedQiwaCode": null,
-      "qiwaConfirmed": false,
-      "regulatoryApplicability": "needs_person_and_entity_verification",
-      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
       "title": "مدير أمن سيبراني",
@@ -1578,6 +1476,31 @@
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
+    },
+    {
+      "title": "مدير تنظيم إداري",
+      "total": 1,
+      "saudi": 1,
+      "nonSaudi": 0,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "121214",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "admin"
+          ],
+          "catalogTier": "decision_guide",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-04/aldlyl-alajrayy-lqrar-twtyn-almhn-aladaryt-almsandt--2-.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "121214",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
       "title": "مدير توظيف",
@@ -1776,6 +1699,31 @@
       "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
     },
     {
+      "title": "مهندس حاسب آلي",
+      "total": 1,
+      "saudi": 0,
+      "nonSaudi": 1,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "215204",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "ict"
+          ],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajrayy-lqrar-twtyn-mhn-alatsalat-wtqnyt-alm-lwmat.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "215204",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
       "title": "موظف استقبال",
       "total": 1,
       "saudi": 1,
@@ -1795,6 +1743,31 @@
         }
       ],
       "referenceCode": "422601",
+      "recordedQiwaCode": null,
+      "qiwaConfirmed": false,
+      "regulatoryApplicability": "needs_person_and_entity_verification",
+      "guidance": "مطابقة اسمية من دليل توطين رسمي؛ انطباق القرار والرمز الفعلي للموظف والأجر والاعتماد والأنشطة تحتاج تحققًا مستقلًا."
+    },
+    {
+      "title": "وسيط سلع مستقبلية",
+      "total": 1,
+      "saudi": 0,
+      "nonSaudi": 1,
+      "status": "guide_exact",
+      "candidateCodes": [
+        {
+          "code": "332401",
+          "matchesGuide": true,
+          "guideDecisionIds": [
+            "sales"
+          ],
+          "catalogTier": "official_gastat_2019",
+          "sourceUrls": [
+            "https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-ala-jray-y-lqrar-twtyn-mhn-almby-at.pdf"
+          ]
+        }
+      ],
+      "referenceCode": "332401",
       "recordedQiwaCode": null,
       "qiwaConfirmed": false,
       "regulatoryApplicability": "needs_person_and_entity_verification",
@@ -1823,5 +1796,13 @@
       "regulatoryApplicability": "needs_person_and_entity_verification",
       "guidance": "تطابق مسمى مع تصنيف هيئة الإحصاء لعام 2019، ويحتاج التحقق من الرمز الحالي في قوى."
     }
-  ]
+  ],
+  "qc": {
+    "sourceRows": 173,
+    "uniqueNormalizedNames": 173,
+    "duplicateExtraRows": 0,
+    "excludedNoContract": 7,
+    "reportingDateProvided": false,
+    "processedAt": "2026-12-28"
+  }
 }
