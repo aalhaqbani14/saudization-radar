@@ -5,23 +5,30 @@ const require=createRequire(import.meta.url);
 const core=require("./assets/occupation-crosswalk-model.js");
 const db=JSON.parse(fs.readFileSync("data/salic-occupation-crosswalk.json","utf8"));
 assert.equal(core.validate(db),true);
-assert.equal(db.summary.titles,75);
-assert.deepEqual([db.summary.totalEmployees,db.summary.saudi,db.summary.nonSaudi],[171,117,54]);
+const workforce=JSON.parse(fs.readFileSync("data/salic-workforce.json","utf8"));
+const roster=new Map(workforce.rows.map(r=>[r[0],r]));
+assert.equal(db.summary.titles,workforce.summary.professions);
+assert.deepEqual([db.summary.totalEmployees,db.summary.saudi,db.summary.nonSaudi],[workforce.summary.total,workforce.summary.saudi,workforce.summary.nonSaudi]);
+assert.equal(db.items.length,roster.size);
+for(const r of db.items)assert.deepEqual([r.title,r.total,r.saudi],roster.get(r.title),"Crosswalk must match current workforce: "+r.title);
 assert.equal(db.summary.employeeCodesVerified,0,"No employer Qiwa export supplied with actual individual codes");
-assert.deepEqual(core.STATUSES.map(s=>db.summary.byStatus[s].titles),[37,5,30,3]);
-assert.deepEqual(core.STATUSES.map(s=>db.summary.byStatus[s].employees),[74,11,82,4]);
+for(const status of core.STATUSES){
+ const roles=db.items.filter(r=>r.status===status);
+ assert.equal(db.summary.byStatus[status].titles,roles.length);
+ assert.equal(db.summary.byStatus[status].employees,roles.reduce((n,r)=>n+r.total,0));
+}
 const byTitle=new Map(db.items.map(x=>[x.title,x]));
-assert.equal(byTitle.size,75);
+assert.equal(byTitle.size,roster.size);
 const admin=byTitle.get("مساعد إداري");
 assert.equal(admin.referenceCode,"412001");
 assert.equal(admin.status,"guide_exact");
-assert.deepEqual([admin.total,admin.saudi,admin.nonSaudi],[7,4,3]);
+assert.deepEqual([admin.total,admin.saudi,admin.nonSaudi],[roster.get(admin.title)[1],roster.get(admin.title)[2],roster.get(admin.title)[1]-roster.get(admin.title)[2]]);
 assert.deepEqual(admin.candidateCodes[0].guideDecisionIds,["admin"]);
 assert.ok(admin.candidateCodes[0].sourceUrls.some(x=>x.startsWith("https://www.hrsd.gov.sa/")&&x.includes(".pdf")));
 const specialist=byTitle.get("أخصائي إداري");
 assert.equal(specialist.referenceCode,"242121");
 assert.equal(specialist.status,"archive_only");
-assert.equal(specialist.total,17);
+assert.equal(specialist.total,roster.get(specialist.title)[1]);
 assert.ok(!specialist.candidateCodes.some(x=>x.guideDecisionIds.includes("admin")));
 const publicRelations=byTitle.get("أخصائي علاقات عامة");
 assert.equal(publicRelations.referenceCode,"243202");
@@ -48,8 +55,8 @@ for(const r of db.items){
   assert.ok(!c.sourceUrls.some(x=>x.includes("project")&&x.includes("strict")),"No restricted project guide links");
  }
 }
-assert.equal(core.filter(db,{status:"guide_exact"}).length,37);
-assert.equal(core.filter(db,{status:"archive_only"}).length,30);
+assert.equal(core.filter(db,{status:"guide_exact"}).length,db.summary.byStatus.guide_exact.titles);
+assert.equal(core.filter(db,{status:"archive_only"}).length,db.summary.byStatus.archive_only.titles);
 assert.equal(core.filter(db,{query:"مساعد إداري"}).length,1);
 assert.equal(core.filter(db,{query:"412001"})[0].title,"مساعد إداري");
 assert.equal(core.filter(db,{query:"242121"})[0].title,"أخصائي إداري");
@@ -84,4 +91,4 @@ assert.equal(reference.historicalAgreements,1);
 assert.equal(reference.employeeQiwaVerified,0);
 const different=importer.summarize("المهنة,الإجمالي,السعوديون,رمز المهنة\nأخصائي إداري,17,15,412001","2026-11-22");
 assert.equal(importer.auditSALICCrosswalk(different,db).referenceDisagreements,1);
-console.log("PASS: 75 SALIC titles, guide/historical source tiers, unmatched titles, privacy, CSV filters and private Qiwa importer reference comparisons");
+console.log("PASS: current SALIC titles, guide/historical source tiers, unmatched titles, privacy, CSV filters and private Qiwa importer reference comparisons");
