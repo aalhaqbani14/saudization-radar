@@ -32,7 +32,7 @@ function extraSupportRoles(d,filter){
 function rowsHtml(d,filter){
  let arr=d.matchedRoles.filter(x=>!filter||(x.title+" "+x.code).includes(filter));
  if(!arr.length)return '<p class="muted">لا توجد نتائج مطابقة لهذا البحث.</p>';
- return '<div class="scroll"><table><thead><tr><th>المسمى في الدليل</th><th>الرمز المرجعي</th><th>حالة رمز الموظف في قوى</th><th>الإجمالي في لقطة سالك</th><th>السعوديون</th><th>غير السعوديين</th>'+(d.grouped?'<th>مجموعة التقنية</th>':'')+'</tr></thead><tbody>'+arr.map(x=>{const v=rows[x.title]||[x.title,0,0];return '<tr><td>'+esc(x.title)+'</td><td class="num">'+esc(x.code)+'</td><td>'+esc(x.employeeQiwaCodeVerified===true?'موثّق':'غير متحقق — يلزم إثبات قوى')+'</td><td class="num">'+v[1]+'</td><td class="num">'+v[2]+'</td><td class="num">'+(v[1]-v[2])+'</td>'+(d.grouped?'<td>'+esc(subnames[x.subgroup]||"")+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>';
+ return '<div class="scroll"><table><thead><tr><th>المسمى في الدليل</th><th>الرمز المرجعي</th><th>حالة رمز الموظف في قوى</th><th>الإجمالي في لقطة سالك</th><th>السعوديون</th><th>غير السعوديين</th>'+(d.grouped?'<th>مجموعة التقنية</th>':'')+'</tr></thead><tbody>'+arr.map(x=>{const v=rows[x.title]||[x.title,0,0];return '<tr><td>'+esc(x.title)+'</td><td class="num">'+esc(x.code)+'</td><td>'+esc(!rows[x.title]||v[1]===0?'لا يوجد موظفون بهذا المسمى في اللقطة الحالية':x.employeeQiwaCodeVerified===true?'موثّق':'غير متحقق — يلزم إثبات قوى')+'</td><td class="num">'+v[1]+'</td><td class="num">'+v[2]+'</td><td class="num">'+(v[1]-v[2])+'</td>'+(d.grouped?'<td>'+esc(subnames[x.subgroup]||"")+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>';
 }
 function render(){
  const filter=$('search').value.trim(),which=$('which').value;
