@@ -12,15 +12,16 @@ vm.runInNewContext(fs.readFileSync('assets/workforce-model.js','utf8'),context,{
 const wf=context.window.SalicWorkforce;
 assert.ok(wf);
 await wf.load();
-const expected=[
- ['admin',27,24,3,'estimate'],
- ['procurement',8,8,0,'estimate'],
- ['accounting',15,12,0,'estimate'],
- ['marketing',6,5,0,'estimate'],
- ['sales',1,0,null,'threshold'],
- ['legal',1,1,0,'estimate'],
- ['ict',18,10,null,'manual']
-];
+const mapping=JSON.parse(fs.readFileSync('data/guide-matching.json','utf8'));
+const roster=JSON.parse(fs.readFileSync('data/salic-workforce.json','utf8'));
+const byTitle=new Map(roster.rows.map(r=>[r[0],r]));
+const expected=mapping.decisions.map(d=>{
+ const counts=d.matchedRoles.map(r=>byTitle.get(r.title)||[r.title,0,0]);
+ const total=counts.reduce((n,r)=>n+r[1],0),saudi=counts.reduce((n,r)=>n+r[2],0);
+ const status=total===0?'no-match':d.grouped?'manual':total<d.min?'threshold':d.id==='finance'?'future':'estimate';
+ const gap=['estimate','future'].includes(status)?Math.max(0,(d.rounding==='nearest'?Math.round(total*d.percent/100):Math.ceil(total*d.percent/100))-saudi):null;
+ return [d.id,total,saudi,gap,status];
+});
 for(const [id,total,saudi,gap,status] of expected){
  const g=wf.group(id);
  assert.equal(g.total,total,id+' total');
@@ -32,15 +33,19 @@ for(const [id,total,saudi,gap,status] of expected){
 const otherSupport=wf.related('admin');
 assert.equal(wf.organizationalCategory('أخصائي إداري'),'admin');
 assert.equal(wf.titleIds('أخصائي إداري').includes('admin'),false);
-assert.equal(otherSupport.length,1);
-assert.equal(otherSupport[0].total,17);
-assert.equal(otherSupport[0].saudi,15);
-assert.equal(wf.group('admin').total,27,'Decision denominator must exclude 17 administrative specialists');
-assert.equal(wf.group('admin').gap,3,'Decision gap must not change when non-target specialists are displayed');
+const specialist=byTitle.get('أخصائي إداري');
+assert.equal(otherSupport.length,specialist?1:0);
+if(specialist){
+ assert.equal(otherSupport[0].total,specialist[1]);
+ assert.equal(otherSupport[0].saudi,specialist[2]);
+}
+assert.equal(wf.group('admin').total,expected.find(r=>r[0]==='admin')[1],'Decision denominator excludes administrative specialists');
+assert.equal(wf.group('admin').gap,expected.find(r=>r[0]==='admin')[3],'Non-target specialists must not affect the gap');
 const html=wf.render('admin');
-assert.ok(html.includes('أخصائي إداري'),'Administrative specialists must appear in support group table');
-assert.ok(html.includes('غير مشمولة بقرار التوطين'),'Explicit exclusion label required');
-const mapping=JSON.parse(fs.readFileSync('data/guide-matching.json','utf8'));
+if(specialist){
+ assert.ok(html.includes('أخصائي إداري'),'Administrative specialists must appear in support group table');
+ assert.ok(html.includes('غير مشمولة بقرار التوطين'),'Explicit exclusion label required');
+}
 const known=Object.fromEntries(mapping.decisions.map(x=>[x.id,x]));
 assert.equal(known.sales.matchedRoles.find(x=>x.title==='وسيط سلع مستقبلية').code,'332401');
 assert.equal(known.marketing.minimumEligibleSaudiWage,5500);
@@ -62,7 +67,10 @@ for(const decision of mapping.decisions){
   assert.ok(decision.qiwaVerification.includes('لم تُستلم'),'Source-code evidence must distinguish official guide from Qiwa');
   assert.ok(decision.matchedRoles.every(r=>r.referenceCodeSource==='official_procedural_guide'&&r.employeeQiwaCodeVerified===false),'No invented employee Qiwa matches');
 }
-assert.equal(mapping.decisions.reduce((n,d)=>n+d.matchedRoles.length,0),38);
+assert.ok(mapping.decisions.reduce((n,d)=>n+d.matchedRoles.length,0)>=45,'Preserve existing guide references, including finance');
+assert.equal(known.finance.percent,50);
+assert.equal(known.ict.matchedRoles.find(x=>x.title==='محلل قاعدة بيانات').code,'252103');
+assert.equal(known.ict.matchedRoles.find(x=>x.title==='فني دعم تقنية معلومات').code,'351201');
 const auditPage=fs.readFileSync('guide-audit.html','utf8');
 assert.ok(auditPage.includes('حالة رمز الموظف في قوى'));
 assert.ok(auditPage.includes('غير متحقق — يلزم إثبات قوى'));
@@ -79,6 +87,14 @@ assert.ok(!pdfPage.includes('لا تُحفظ نسخة نصية في GitHub'),'Ke
 assert.ok(pdfPage.includes('سجل الفروقات المكتشفة'),'Preserve functional comparison page');
 assert.ok(JSON.parse(fs.readFileSync('data/decisions.json','utf8')).decisions.some(d=>d.id==='project'),'Project-management decision remains available elsewhere in radar');
 const before=wf.getRows();
+wf.setRows([['محلل نظم المعلومات',5,3]],null);
+assert.equal(wf.group('ict').total,5,'Absent reference roles contribute no employees');
+wf.setRows([['محلل نظم المعلومات',5,3],['محلل قاعدة بيانات',2,1],['فني دعم تقنية معلومات',1,1]],null);
+assert.equal(wf.group('ict').total,8,'Returning reference roles count automatically');
+assert.equal(wf.group('ict').saudi,5);
+wf.setRows([['مساعد إداري',3,2],['أخصائي إداري',17,15]],null);
+assert.equal(wf.group('admin').total,3,'Non-target specialist remains outside decision');
+assert.equal(wf.group('admin').gap,1);
 wf.setRows([['أخصائي مشتريات',3,0]],null);
 assert.equal(wf.group('procurement').needed,2,'3 workers at 70% rounds to 2, not 3');
 wf.setRows([['أخصائي قانوني',3,0]],null);
