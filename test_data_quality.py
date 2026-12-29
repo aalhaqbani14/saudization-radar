@@ -49,7 +49,18 @@ class DataQuality(unittest.TestCase):
 
     def test_unique_decision_and_code_ids(self):
         self.assertEqual(len({x['id'] for x in self.d}), len(self.d))
-        self.assertEqual(len({x['code'] for x in self.o}), len(self.o))
+        self.assertEqual(len({(x['code'],x['title']) for x in self.o}), len(self.o))
+        by_code={}
+        for role in self.o:
+            by_code.setdefault(role['code'],[]).append(role)
+        for code,roles in by_code.items():
+            if len(roles)>1:
+                # The official finance guide lists two titles for one code.
+                # Retain both titles but do not treat them as separate codes.
+                self.assertEqual(code,'241204')
+                self.assertEqual({r['title'] for r in roles},{'مستشار استثمار','خبير استثمار'})
+                self.assertTrue(all(r['decisionIds']==['finance'] for r in roles))
+                self.assertEqual(len({r['source'] for r in roles}),1)
 
     def test_occupation_links_are_resolvable(self):
         ids = {x['id'] for x in self.d}
