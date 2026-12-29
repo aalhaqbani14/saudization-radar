@@ -35,6 +35,7 @@ def main():
  assert len({x['id'] for x in guide['decisions']})==len(guide['decisions'])
  seen_rules=set()
  names={r[0] for r in rows}
+ absent_reference_roles=[]
  for decision in guide['decisions']:
   assert decision['id'] in ids
   assert decision['id'] not in seen_rules
@@ -47,14 +48,17 @@ def main():
   roles=decision['matchedRoles']
   assert len({r['code'] for r in roles})==len(roles),'Duplicate official code inside decision'
   assert len({r['title'] for r in roles})==len(roles),'Duplicate job title inside decision'
-  assert all(r['title'] in names and len(r['code'])==6 and r['code'].isdigit() for r in roles),'Code mapping not tied to published title'
+  # A regulatory reference can remain valid when the current roster has no employees in that role.
+  # Validate its structure and provenance independently; zero roster matches are not errors.
+  assert all(isinstance(r['title'],str) and r['title'].strip() and isinstance(r['code'],str) and len(r['code'])==6 and r['code'].isascii() and r['code'].isdigit() for r in roles),'Invalid reference title or occupation code'
+  assert all(r.get('referenceCodeSource')=='official_procedural_guide' and r.get('employeeQiwaCodeVerified') is False for r in roles),'Reference code must not be presented as verified employee code'
+  absent_reference_roles.extend((decision['id'],r['title']) for r in roles if r['title'] not in names)
   excluded=decision.get('relatedNonTargetRoles',[])
-  assert all(x['decisionApplicable'] is False and x['title'] in names for x in excluded)
+  assert all(x['decisionApplicable'] is False and isinstance(x['title'],str) and x['title'].strip() for x in excluded)
   assert not ({x['title'] for x in excluded} & {x['title'] for x in roles}), 'Non-target organizational roles must not enter decision counts'
   if decision['id']=='admin':
    assert {x['title'] for x in excluded}=={'أخصائي إداري'}
-   specialist=next(row for row in rows if row[0]=='أخصائي إداري')
-   assert specialist[1:]==[17,15]
+   assert all(r['title']!='أخصائي إداري' for r in roles),'Non-target role must remain excluded even when staffing changes'
   if decision.get('grouped'):
    assert all(r.get('subgroup') in ('engineering','development','support') for r in roles)
   if decision.get('phases'):
@@ -64,6 +68,7 @@ def main():
  # For the uploaded guides: 3 * 70% -> 2; 16 * 60% -> 10; 23 * 40% -> 9.
  # Equivalent integer arithmetic avoids floating-point ambiguities.
  assert [nearest(3,70),nearest(16,60),nearest(23,40),nearest(23,50)]==[2,10,9,12]
+ print('INFO: regulatory reference roles absent from current workforce:',len(absent_reference_roles),'(retained with zero roster matches).')
  print('PASS: verified guide matches',len(guide['decisions']),'decisions;',sum(len(x['matchedRoles']) for x in guide['decisions']),'title-code pairs.')
  print('PASS: workforce',sm['total'],'employees;',sm['professions'],'unique titles;',len(ids),'decisions;',len(registry['sources']),'registered decision sources;',len(inspection.get('records',[])),'inspection snapshots')
  print('NOTICE: aggregate integrity does not prove HRSD profession-code matching, payroll eligibility, applicability or current compliance.')
