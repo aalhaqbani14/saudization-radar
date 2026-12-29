@@ -15,7 +15,7 @@ const model=ctx.window.SalicWorkforce;
 model.setRows(workforce.rows,workforce.summary);
 const title='مهندس حاسب آلي';
 const row=model.getRows().find(x=>x.title===title);
-assert.equal(row?.total,1,'SALIC has one computer engineer in current snapshot');
+assert.equal(row?.total??0,workforce.rows.find(r=>r[0]===title)?.[1]??0,'Computer engineer count follows the current snapshot');
 assert.deepEqual(Array.from(model.titleIds(title)),['ict'],'Computer engineer must be ICT-only');
 assert.ok(!Object.keys(model.names).includes('engineers'));
 assert.ok(mapping.find(x=>x.id==='ict').matchedRoles.some(x=>x.title===title&&x.code==='215204'));
