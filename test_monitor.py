@@ -99,7 +99,8 @@ class MonitorTests(unittest.TestCase):
   urls={x['url'] for x in monitor.monitored_sources()}
   catalogue=json.loads(Path('data/decisions.json').read_text(encoding='utf-8'))['decisions']
   candidates={d['source'] for d in catalogue if not d['source'].split('?')[0].lower().endswith('.pdf')}
-  self.assertEqual(len(catalogue),21)
+  self.assertGreaterEqual(len(catalogue),22)
+  self.assertIn('finance',{d['id'] for d in catalogue})
   self.assertTrue(candidates.issubset(urls), 'All decision HTML sources, even unrelated sectors, must be watched')
   self.assertGreaterEqual(len(urls),len(candidates)+2)
 
